@@ -8,7 +8,7 @@ defaults write $ALT_TAB_PREFS startAtLogin -string true
 defaults write $ALT_TAB_PREFS screenRecordingPermissionSkipped -string true
 defaults write $ALT_TAB_PREFS menubarIconShown -string false
 defaults write $ALT_TAB_PREFS "NSStatusItem Visible Item-0" -bool false
-defaults delete $ALT_TAB_PREFS "NSStatusItem Preferred Position Item-0"
+defaults delete $ALT_TAB_PREFS "NSStatusItem Preferred Position Item-0" 2>/dev/null || true
 
 # disable automatic updates and crash reporting
 defaults write $ALT_TAB_PREFS updatePolicy -int 0
