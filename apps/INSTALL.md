@@ -1,4 +1,4 @@
-# Setting Apps Preferences
+# App Preferences Setup
 
 - [Raycast](#raycast)
 - [Ghostty](#ghostty)
@@ -13,7 +13,8 @@
 
 ## Raycast
 
-[Raycast](https://www.raycast.com/) preferences are exported in `<date>-backup.rayconfig` files under the [`/apps/raycast/`](/apps/raycast/).
+[Raycast](https://www.raycast.com/) preferences are exported in `<date>-backup.rayconfig` files
+under the [`/apps/raycast/`](/apps/raycast/) dir.
 
 To setup **Raycast** app, open it up and complete the welcome journey, making sure to:
 
@@ -22,21 +23,25 @@ To setup **Raycast** app, open it up and complete the welcome journey, making su
 - set it to replace the macos emoji picker
 - grant it full access to _calendar_ / _contacts_ / _file system_ / _accessibility_
 
-Then import raycast settings, going to `settings (⌘ + ,)` > `Advanced` > `Import/Export`, and selecting the [backup file](/apps/raycast/backup.rayconfig).
+Then import raycast settings, going to `settings (⌘ + ,)` > `Advanced` > `Import/Export`, and selecting
+one of the [backup files](/apps/raycast/).
 
 Lastly, go to `Settings` > `Keyboard` > `Keyboard Shortcuts...` > `Spotlight` and remove the shortcut for Spotlight.
 
 ## Ghostty
 
-The [Ghostty](https://ghostty.org/) terminal emulator reads its preferences from a `$XDG_CONFIG_HOME/ghostty/config` file, which gets symlinked alongside all other dotfiles.
+The [Ghostty](https://ghostty.org/) terminal emulator reads its preferences from the
+`$XDG_CONFIG_HOME/ghostty/config` file, which gets symlinked alongside all other dotfiles.
 
 Hence, no action required.
 
 ## AltTab
 
-The [Alt-tab](https://alt-tab-macos.netlify.app/) app reads its preferences from the `/Library/Preferences/com.lwouis.alt-tab-macos.plist` file (associated with the `com.lwouis.alt-tab-macos` domain).
+The [Alt-tab](https://alt-tab-macos.netlify.app/) app reads its preferences from the
+`/Library/Preferences/com.lwouis.alt-tab-macos.plist` file (associated with the `com.lwouis.alt-tab-macos` domain).
 
-The [`alt-tab-settings.sh`](/apps/alt-tab/alt-tab-settings.sh) script sets `alt-tab` preferences by updating directly the plist file using the `defaults` command.
+The [`alt-tab-settings.sh`](/apps/alt-tab/alt-tab-settings.sh) script sets `alt-tab` preferences
+by updating directly the plist file using the `defaults` command.
 
 To apply `alt-tab` settings, simply source the script:
 
@@ -48,9 +53,11 @@ Then open the app, and grant it accessibility access rights only (no screen reco
 
 ## Keyclu
 
-The [KeyClu](https://github.com/Anze/KeyCluCask) app reads its preferences from the  `/Library/Preferences/com.0804Team.KeyClu.plist` file (associated with the `com.0804Team.KeyClu` domain).
+The [KeyClu](https://github.com/Anze/KeyCluCask) app reads its preferences from the
+`/Library/Preferences/com.0804Team.KeyClu.plist` file (associated with the `com.0804Team.KeyClu` domain).
 
-The [`keyclu-settings.sh`](/apps/keyclu/keyclu-settings.sh) script sets `keyclu` preferences by updating directly the plist file using the `defaults` command.
+The [`keyclu-settings.sh`](/apps/keyclu/keyclu-settings.sh) script sets `keyclu` preferences
+by updating directly the plist file using the `defaults` command.
 
 To apply `keyclu` settings, simply source the script:
 
@@ -64,9 +71,12 @@ It might be worth also to download and import the [keyclu extensions](https://gi
 
 ## Hidden Bar
 
-The [HiddenBar](https://github.com/dwarvesv/hidden) app reads its preferences from the  `Library/Containers/com.dwarvesv.minimalbar/Data/Library/Preferences/com.dwarvesv.minimalbar.plist` file (associated with the `com.dwarvesv.minimalbar` domain).
+The [HiddenBar](https://github.com/dwarvesv/hidden) app reads its preferences from the
+`Library/Containers/com.dwarvesv.minimalbar/Data/Library/Preferences/com.dwarvesv.minimalbar.plist` file
+(associated with the `com.dwarvesv.minimalbar` domain).
 
-The [`hiddenbar-settings.sh`](/apps/hiddenbar/hiddenbar-settings.sh) script sets `hiddenbar` preferences by updating directly the plist file using the `defaults` command.
+The [`hiddenbar-settings.sh`](/apps/hiddenbar/hiddenbar-settings.sh) script sets `hiddenbar` preferences
+by updating directly the plist file using the `defaults` command.
 
 To apply `hiddenbar` settings, simply source the script:
 
@@ -78,9 +88,12 @@ Then, open the app and declutter the system bar.
 
 ## VSCode
 
-Visual Studio Code reads user preferences from the `settings.json` file, user's specific key bindings from the `keybindings.json` file, and user's specified snippets from the `snippets` dir, under the `$HOME/Library/Application Support/Code/User/` directory.
+Visual Studio Code reads preferences from `settings.json`, key bindings from `keybindings.json`,
+and snippets from the `snippets` directory, under the
+`$HOME/Library/Application Support/Code/User/` directory.
 
-All three files are defined under the [`/vscode`](/apps/vscode/) directory. To load them, run the following shell commands:
+All three files are defined under the [`/vscode`](/apps/vscode/) directory.
+To load them, run the following shell commands:
 
 ```sh
 # first remove current settings if present
@@ -95,12 +108,12 @@ stow -d <this-repo-path>/apps/vscode -t $VSCODE_PREFS_PATH -S .
 
 ## Telegram
 
-[Telegram](https://telegram.org) preferences should be set manually. Open the app and log in with QR code via the iPhone, and then set the following preferences:
+[Telegram](https://telegram.org) preferences must be set manually.
+Open the app and log in with QR code via the iPhone, and then set the following preferences:
 
 - Enable mic and cam access
 - Go to `Settings` > `General` and disable large emoji
 - Go to `Settings` > `Notifications` and set to not include channels in notification badge
-- Go to `Settings` > `Data & storage` and enable adult content
 - Go to `Settings` > `Appearance` and set theme from _night accent_ to _system_
 - Go to `Settings` > `Appearance` and set app icon to _flat B/W_
 
@@ -118,4 +131,5 @@ stow -d <this-repo-path>/apps/vscode -t $VSCODE_PREFS_PATH -S .
 
 However, just in case the custom color theme gets lost, it is saved in [`apps/linear/theme.json`](/apps/linear/theme.json).
 
-To apply it, open the app, go to `preferences` > `interface and theme` > `sharing`. Then, click `import theme` and paste the content of the backup file.
+To apply it, open the app, go to `Preferences` > `Interface and Theme` > `Sharing`.
+Then, click `import theme` and paste the content of the backup file.
