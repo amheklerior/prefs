@@ -43,3 +43,9 @@ They are part of my [System Environment Setup](https://github.com/Amheklerior/sy
 
 These settings automation scripts required a fair share of trial and error, insanity, and an embarassing number of reboots.
 I'd have probably lost my will to live if it wasn't for [`plistwatch`](https://github.com/catilac/plistwatch). Thanks ❤️
+
+## License
+
+Licensed under [MIT](LICENCE) © Andrea Amato 2026
+
+_For information, see [TLDR Legal / MIT](https://www.tldrlegal.com/license/mit-license)_
