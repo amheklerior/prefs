@@ -106,10 +106,10 @@ defaults write com.apple.iCal BirthdayEventsGenerationLastLocale -string "en_IT"
 #------------------------------------------------------------------------------------#
 echo "$LOG_PREFIX enabling location-based timezone..."
 
-# Enable date and time syncrhorization
+# Enable date and time synchronization
 sudo systemsetup -setusingnetworktime on
 
-# Set timezone atuomatically based on current location
+# Set timezone automatically based on current location
 sudo defaults write /Library/Preferences/com.apple.timezone.auto Active -bool true
 
 # Set system timezone manually (remember to disable the automatic timezone option above)
@@ -150,10 +150,10 @@ sudo pmset -a lidwake 1
 # Enable wakeup when devices with same Cloud ID are near
 sudo pmset -a proximitywake 1
 
-# Enable wakup when switching power source
+# Enable wakeup when switching power source
 sudo pmset -a acwake 1
 
-# Enable wakup on network access, unless on battery
+# Enable wakeup on network access, unless on battery
 sudo pmset -a womp 1
 sudo pmset -b womp 0
 
@@ -193,7 +193,7 @@ echo "$LOG_PREFIX setting up appearance and UI preferences..."
 # Switch to Dark theme
 # NOTE: other options are:
 # - `Light` -> leave both unset
-# - `Auto`  -> only set `AppleInterfaceStyleSwithesAutomatically` to 1
+# - `Auto`  -> only set `AppleInterfaceStyleSwitchesAutomatically` to 1
 defaults write -g AppleInterfaceStyle -string "Dark"
 # defaults write -g AppleInterfaceStyleSwitchesAutomatically -int 1
 
@@ -296,7 +296,7 @@ defaults write -g com.apple.keyboard.fnState -bool false
 
 # Fn/🌐︎ key press behaviour:
 # 0: do nothing
-# 1: change input source (swhith between keyboard layouts)
+# 1: change input source (switch between keyboard layouts)
 # 2: show emojis, symbols, and more
 # 3: start dictation
 defaults write com.apple.HIToolbox AppleFnUsageType -int 0
@@ -339,8 +339,8 @@ defaults write com.apple.driver.AppleBluetoothMultitouch.trackpad Clicking -bool
 defaults write com.apple.AppleMultitouchTrackpad FirstClickThreshold -int 1
 defaults write com.apple.AppleMultitouchTrackpad SecondClickThreshold -int 1
 
-# Prefer sublte clicking sound
-defaults write com.apple.AppleMultitouchTrackpad ActuationStrenght -int 0
+# Prefer subtle clicking sound
+defaults write com.apple.AppleMultitouchTrackpad ActuationStrength -int 0
 
 # Disable force-click and haptic feedback
 defaults write com.apple.AppleMultitouchTrackpad ActuateDetents -int 0
@@ -401,7 +401,7 @@ defaults write com.apple.AppleMultitouchTrackpad TrackpadFourFingerVertSwipeGest
 defaults write com.apple.driver.AppleBluetoothMultitouch.trackpad TrackpadThreeFingerVertSwipeGesture -int 0
 defaults write com.apple.driver.AppleBluetoothMultitouch.trackpad TrackpadFourFingerVertSwipeGesture -int 0
 
-# Disable festures: App Launchpad, Desktop Reveal
+# Disable features: App Launchpad, Desktop Reveal
 defaults write com.apple.dock showLaunchpadGestureEnabled -bool false
 defaults write com.apple.dock showDesktopGestureEnabled -bool false
 defaults write com.apple.AppleMultitouchTrackpad TrackpadFourFingerPinchGesture -int 0
@@ -536,7 +536,7 @@ defaults write com.apple.dock orientation -string "bottom"
 defaults write com.apple.dock autohide -bool true
 
 # Autohide animation properties: in seconds (requires autohide)
-# NOTE: Impractically slow to force myself not using it at all
+# NOTE: impractically slow to force a keyboard-only workflow
 defaults write com.apple.dock autohide-delay -float 1000
 
 # Set dock icons size in pixels

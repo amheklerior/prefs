@@ -41,7 +41,7 @@ The [`alt-tab-settings.sh`](/apps/alt-tab/alt-tab-settings.sh) script sets `alt-
 To apply `alt-tab` settings, simply source the script:
 
 ```sh
-source <this-repo-path>/apps/apt-tab/alt-tab-settings.sh
+source <this-repo-path>/apps/alt-tab/alt-tab-settings.sh
 ```
 
 Then open the app, and grant it accessibility access rights only (no screen recording).
@@ -74,7 +74,7 @@ To apply `hiddenbar` settings, simply source the script:
 source <this-repo-path>/apps/hiddenbar/hiddenbar-settings.sh
 ```
 
-Then, opne the app and declutter the system bar.
+Then, open the app and declutter the system bar.
 
 ## VSCode
 

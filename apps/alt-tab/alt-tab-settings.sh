@@ -3,7 +3,7 @@
 # apps config plist file paths
 local ALT_TAB_PREFS="com.lwouis.alt-tab-macos"
 
-# start at login without manu bar icon and no screen recording permissions
+# start at login without menu bar icon and no screen recording permissions
 defaults write $ALT_TAB_PREFS startAtLogin -string true
 defaults write $ALT_TAB_PREFS screenRecordingPermissionSkipped -string true
 defaults write $ALT_TAB_PREFS menubarIconShown -string false
@@ -41,7 +41,7 @@ defaults write $ALT_TAB_PREFS titleTruncation -int 1
 # enable vim-style navigation
 # NOTE: hold down ⌘ to open alt-tab selection list,
 # move up and down the list with J-K keys (no arrows),
-# release to focus the seleced window.
+# release to focus the selected window.
 defaults write $ALT_TAB_PREFS holdShortcut '"\U2318"'
 defaults write $ALT_TAB_PREFS arrowKeysEnabled -string false
 defaults write $ALT_TAB_PREFS vimKeysEnabled -string true

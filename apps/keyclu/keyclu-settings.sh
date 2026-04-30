@@ -10,7 +10,7 @@ defaults write $KEYCLU_PREFS SUSendProfileInfo -bool false
 defaults write $KEYCLU_PREFS SUAutomaticallyUpdate -bool false
 defaults write $KEYCLU_PREFS SUEnableAutomaticChecks -bool false
 
-# start at login without manu bar icon
+# start at login without menu bar icon
 defaults write $KEYCLU_PREFS launchAtLogin -bool true
 defaults write $KEYCLU_PREFS hideMenuIcon -bool true
 
@@ -32,7 +32,7 @@ defaults write $KEYCLU_PREFS amountOfColumns -int 4
 defaults write $KEYCLU_PREFS fontSize -float 12
 defaults write $KEYCLU_PREFS showHotkeyOnTheRight -bool true
 
-# highlighting in yellow the showrtcuts that match the currently pressed keys
+# highlighting in yellow the shortcuts that match the currently pressed keys
 defaults write $KEYCLU_PREFS showHighlight -bool true
 defaults write $KEYCLU_PREFS highlightAccentColor -int 2
 

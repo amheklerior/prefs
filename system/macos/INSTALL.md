@@ -10,8 +10,8 @@ A good deal of system-wide preferences has been automated into the [`system/maco
 - set automatic download of system updates
 - set automatic installation of critical updates
 - set power management settings
-- set UI and appearence preferences
-- set screens, keyboard, mouse, trackpad, and other devide settings
+- set UI and appearance preferences
+- set screens, keyboard, mouse, trackpad, and other device settings
 - set audio and sounds settings
 - disables unused systems like Siri, Spotlight indexing, etc
 - ensure the Dock never appears
@@ -25,7 +25,7 @@ source <this-repo-path>/system/macos/osx-prefs.sh
 
 Then restart the system, to make sure all settings are applied.
 
-After this, a few manual steps remains...
+After this, a few manual steps remain...
 
 ### Connect internet accounts
 
@@ -72,7 +72,7 @@ Then, open a new terminal window and run the following shell command:
 source <this-repo-path>/system/macos/apple-apps.sh
 ```
 
-Then, [re-eneble the SIP](/system/macos/INSTALL.md#enablingdisabling-sip-system-integrity-protection-on-macos) and restart.
+Then, [re-enable the SIP](/system/macos/INSTALL.md#enablingdisabling-sip-system-integrity-protection-on-macos) and restart.
 
 After that, the following manual steps remains...
 
@@ -115,7 +115,7 @@ Open a **Finder** window and do the following:
 
 - Go to `Settings` > `Sidebar` and remove _recent_, _applications_, and add the _home dir_
 - Go to `Settings` > `Tags` and delete all tags
-- From the sidebar, add _Inbox_, _Recources_, and _Archive_ iCloud dirs
+- From the sidebar, add _Inbox_, _Resources_, and _Archive_ iCloud dirs
 - From the sidebar, set the following order: _home_, _desktop_, _documents_, _downloads_, _airdrop_
 
 ### Contacts
