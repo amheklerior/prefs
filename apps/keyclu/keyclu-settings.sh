@@ -1,7 +1,7 @@
 #!/usr/bin/env zsh
 
 # apps config plist file paths
-local KEYCLU_PREFS="com.0804Team.KeyClu"
+KEYCLU_PREFS="com.0804Team.KeyClu"
 
 # don't send profile info
 defaults write $KEYCLU_PREFS SUSendProfileInfo -bool false

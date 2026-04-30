@@ -54,7 +54,7 @@ defaults write com.apple.rapport familySyncedName -string $name
 #------------------------------------------------------------------------------------#
 echo "$LOG_PREFIX enabling automatic software updates preferences..."
 
-local updates="/Library/Preferences/com.apple.SoftwareUpdates"
+updates="/Library/Preferences/com.apple.SoftwareUpdates"
 
 # Automatically check for software updates and download them
 sudo defaults write $updates AutomaticCheckEnabled -bool true
@@ -414,7 +414,7 @@ defaults write com.apple.driver.AppleBluetoothMultitouch.trackpad TrackpadFiveFi
 #------------------------------------------------------------------------------------#
 echo "$LOG_PREFIX setting up login window screen appearance..."
 
-local loginwindow=/Library/Preferences/com.apple.loginwindow
+loginwindow=/Library/Preferences/com.apple.loginwindow
 
 # Hide user name and avatar
 sudo defaults write $loginwindow HideUserAvatarAndName -bool true

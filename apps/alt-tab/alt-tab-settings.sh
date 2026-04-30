@@ -1,7 +1,7 @@
 #!/usr/bin/env zsh
 
 # apps config plist file paths
-local ALT_TAB_PREFS="com.lwouis.alt-tab-macos"
+ALT_TAB_PREFS="com.lwouis.alt-tab-macos"
 
 # start at login without menu bar icon and no screen recording permissions
 defaults write $ALT_TAB_PREFS startAtLogin -string true

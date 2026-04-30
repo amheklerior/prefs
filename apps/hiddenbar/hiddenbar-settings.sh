@@ -1,7 +1,7 @@
 #!/usr/bin/env zsh
 
 # apps config plist file paths
-local HIDDEN_BAR_PREFS="com.dwarvesv.minimalbar"
+HIDDEN_BAR_PREFS="com.dwarvesv.minimalbar"
 
 # autorun at login, without showing preferences
 defaults write $HIDDEN_BAR_PREFS isAutoStart -bool true

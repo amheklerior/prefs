@@ -1,6 +1,6 @@
 #!/usr/bin/env zsh
 
-local LOG_PREFIX="[Apple apps prefs]:"
+LOG_PREFIX="[Apple apps prefs]:"
 
 #------------------------------------------------------------------------------------#
 #                           • SAFARI PREFS •                                         #
