@@ -41,13 +41,14 @@ sudo -v
 #                            • Computer Name •                                       #
 #------------------------------------------------------------------------------------#
 
-echo "$LOG_PREFIX setting computer name to 'amheklerior'"
+name="amheklerior"
+echo "$LOG_PREFIX setting computer name to '$name'"
 
 # Set computer name
-sudo scutil --set ComputerName $name
-sudo scutil --set HostName $name
-sudo scutil --set LocalHostName $name
-defaults write com.apple.rapport familySyncedName -string $name
+sudo scutil --set ComputerName "$name"
+sudo scutil --set HostName "$name"
+sudo scutil --set LocalHostName "$name"
+defaults write com.apple.rapport familySyncedName -string "$name"
 
 #------------------------------------------------------------------------------------#
 #                            • Software Updates •                                    #
