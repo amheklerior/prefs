@@ -1,4 +1,4 @@
-#!/usr/bin/env zsh
+#!/usr/bin/env bash
 
 # apps config plist file paths
 KEYCLU_PREFS="com.0804Team.KeyClu"

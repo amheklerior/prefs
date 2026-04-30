@@ -1,4 +1,4 @@
-#!/usr/bin/env zsh
+#!/usr/bin/env bash
 
 # apps config plist file paths
 ALT_TAB_PREFS="com.lwouis.alt-tab-macos"
