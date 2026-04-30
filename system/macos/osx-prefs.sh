@@ -429,9 +429,6 @@ sudo defaults write $loginwindow RetriesUntilHint -int 0
 # Show the Sleep, Restart and Shutdown buttons
 sudo defaults write $loginwindow PowerOffDisabled -bool false
 
-# Reveal IP address, hostname, OS version, etc. when clicking the clock in the login window
-sudo defaults write $loginwindow AdminHostInfo HostName
-
 #------------------------------------------------------------------------------------#
 #                             • Screenshots •                                        #
 #------------------------------------------------------------------------------------#
@@ -655,11 +652,6 @@ defaults write com.apple.finder FXInfoPanesExpanded -dict \
   General -bool true \
   OpenWith -bool true \
   Privileges -bool true
-
-# Disable disk image verification
-defaults write com.apple.frameworks.diskimages skip-verify -bool true
-defaults write com.apple.frameworks.diskimages skip-verify-locked -bool true
-defaults write com.apple.frameworks.diskimages skip-verify-remote -bool true
 
 # Automatically open a new Finder window when a volume is mounted
 defaults write com.apple.frameworks.diskimages auto-open-ro-root -bool true
