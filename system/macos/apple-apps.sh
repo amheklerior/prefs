@@ -1,11 +1,18 @@
 #!/usr/bin/env bash
 
-LOG_PREFIX="[Apple apps prefs]:"
+if [[ -t 1 ]]; then
+  readonly GREY='\033[0;37m'
+  readonly RESET='\033[0m'
+else
+  readonly GREY='' RESET=''
+fi
+
+log() { echo -e "${GREY}[Apple Apps Prefs] $*${RESET}"; }
 
 #------------------------------------------------------------------------------------#
 #                           • SAFARI PREFS •                                         #
 #------------------------------------------------------------------------------------#
-echo "$LOG_PREFIX configuring Safari..."
+log "configuring Safari..."
 
 # Block all cookies
 defaults write com.apple.Safari BlockStoragePolicy -int 0
@@ -39,7 +46,7 @@ defaults write com.apple.Safari OpenNewTabsInFront -bool false
 #------------------------------------------------------------------------------------#
 #                         • APPLE APPS PREFS •                                       #
 #------------------------------------------------------------------------------------#
-echo "$LOG_PREFIX configuring Contacts, Mail, Notes, and Passwords apps..."
+log "configuring Contacts, Mail, Notes, and Passwords apps..."
 
 # Enable short names for contacts with format "John D." rather than just "John"
 defaults write -g NSPersonNameDefaultShortNameEnabled -int 0
