@@ -48,7 +48,8 @@ sudo -v
 #                            • Computer Name •                                       #
 #------------------------------------------------------------------------------------#
 
-name="amheklerior"
+read -r -p "Enter computer name [amheklerior]: " name
+name="${name:-amheklerior}"
 log "setting computer name to '$name'"
 
 # Set computer name
