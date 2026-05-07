@@ -31,7 +31,7 @@ Lastly, go to `Settings` > `Keyboard` > `Keyboard Shortcuts...` > `Spotlight` an
 ## Ghostty
 
 The [Ghostty](https://ghostty.org/) terminal emulator reads its preferences from the
-`$XDG_CONFIG_HOME/ghostty/config` file, which gets symlinked alongside all other dotfiles.
+`$XDG_CONFIG_HOME/ghostty/config.ghostty` file, which gets symlinked alongside all other dotfiles.
 
 Hence, no action required.
 

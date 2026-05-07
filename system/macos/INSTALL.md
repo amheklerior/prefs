@@ -96,7 +96,7 @@ _suggestions_, and _privacy report_ sections.
 - go to `Settings` > `Sidebar` and remove _recent_, _applications_, and add the _home dir_
 - go to `Settings` > `Tags` and delete all tags
 - from the sidebar, add _Inbox_, _Resources_, and _Archive_ iCloud dirs
-- from the sidebar, set the following order: _home_, _desktop_, _documents_, _downloads_, _airdrop_
+- from the sidebar, set the following order: _home_, _desktop_, _iCloud dirs_, _downloads_, _airdrop_
 
 **on Contacts**:
 

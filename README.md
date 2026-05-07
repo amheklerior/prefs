@@ -46,6 +46,6 @@ I'd have probably lost my will to live if it wasn't for [`plistwatch`](https://g
 
 ## License
 
-Licensed under [MIT](LICENCE) © Andrea Amato 2026
+Licensed under [MIT](LICENSE) © Andrea Amato 2026
 
 _For information, see [TLDR Legal / MIT](https://www.tldrlegal.com/license/mit-license)_
