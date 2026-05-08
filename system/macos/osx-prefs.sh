@@ -459,6 +459,10 @@ defaults write com.apple.screencapture disable-shadow -bool true
 #------------------------------------------------------------------------------------#
 log "disabling Siri, Spotlight, Notification center, and other unused systems..."
 
+# Disable widgets
+defaults write com.apple.WindowManager StandardHideWidgets -bool true
+defaults write com.apple.WindowManager StageManagerHideWidgets -bool true
+
 # Disable Siri
 defaults write com.apple.assistant.support "Assistant Enabled" -bool false
 defaults write com.apple.Siri StatusMenuVisible -bool false
