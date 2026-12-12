@@ -13,5 +13,5 @@
   "editor.formatOnSave": true,
   "editor.semanticHighlighting.enabled": true,
   "terminal.integrated.minimumContrastRatio": 1,
-  "redhat.telemetry.enabled": false,
+  "redhat.telemetry.enabled": false
 }

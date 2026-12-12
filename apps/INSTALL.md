@@ -88,23 +88,28 @@ Then, open the app and declutter the system bar.
 
 ## VSCode
 
-Visual Studio Code reads preferences from `settings.json`, key bindings from `keybindings.json`,
-and snippets from the `snippets` directory, under the
-`$HOME/Library/Application Support/Code/User/` directory.
+Visual Studio Code reads user preferences from
+`$HOME/Library/Application Support/Code/User/settings.json`.
 
-All three files are defined under the [`/vscode`](/apps/vscode/) directory.
-To load them, run the following shell commands:
+The [`/vscode/settings.json`](/apps/vscode/settings.json) file holds only the settings worth
+keeping. The live file is **not** symlinked: VS Code and its extensions write to it all the time,
+so it stays a regular, machine-local file.
+
+To apply the settings, run:
 
 ```sh
-# first remove current settings if present
-VSCODE_PREFS_PATH="$HOME/Library/Application Support/Code/User"
-[[ -e $VSCODE_PREFS_PATH/snippets ]] && rm -rf $VSCODE_PREFS_PATH/snippets
-[[ -e $VSCODE_PREFS_PATH/keybindings.json ]] && rm $VSCODE_PREFS_PATH/keybindings.json
-[[ -e $VSCODE_PREFS_PATH/settings.json ]] && rm $VSCODE_PREFS_PATH/settings.json
-
-# then, symlink the preferences directory of this repository:
-stow -d <this-repo-path>/apps/vscode -t $VSCODE_PREFS_PATH -S .
+bash <this-repo-path>/apps/vscode/vscode-settings.sh
 ```
+
+- If the live `settings.json` doesn't exist, it is created from the repo file.
+- Otherwise the repo settings are deep-merged into it. Repo values win, and settings that exist
+  only locally are kept.
+
+Running the script again is safe. To keep a setting you changed in VS Code, copy it into the repo
+file by hand.
+
+> [!NOTE]
+> Keep the repo file strict JSON (no comments or trailing commas).
 
 ## Telegram
 
