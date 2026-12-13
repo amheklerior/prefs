@@ -1,8 +1,8 @@
 # MacOS Settings
 
-This guide walks you through setting up macOS system preferences and Apple apps on a new machine.
-Most settings are automated via shell scripts; a handful of manual steps are required for accounts,
-security features, and individual Apple app configuration.
+This guide walks you through setting up macOS system preferences and Apple apps on a new machine. Most settings are
+automated via shell scripts; a handful of manual steps are required for accounts, security features, and individual
+Apple app configuration.
 
 ## System Preferences
 
@@ -46,7 +46,8 @@ Additionally, on laptop devices:
 
 ## Apple Apps Preferences
 
-First, [disable System Integrity Protection (SIP)](/system/macos/INSTALL.md#enablingdisabling-sip-system-integrity-protection-on-macos)
+First,
+[disable System Integrity Protection (SIP)](/system/macos/INSTALL.md#enablingdisabling-sip-system-integrity-protection-on-macos)
 (This is necessary to be able to setup Apple apps preferences via scripts).
 
 Then, open a new terminal window and run the following shell command:
@@ -55,7 +56,8 @@ Then, open a new terminal window and run the following shell command:
 source <this-repo-path>/system/macos/apple-apps.sh
 ```
 
-Then, [re-enable the SIP](/system/macos/INSTALL.md#enablingdisabling-sip-system-integrity-protection-on-macos) and restart.
+Then, [re-enable the SIP](/system/macos/INSTALL.md#enablingdisabling-sip-system-integrity-protection-on-macos) and
+restart.
 
 After that, the following manual steps remain...
 
@@ -88,8 +90,8 @@ After that, the following manual steps remain...
 
 **on Safari**:
 
-- open **Safari** and make sure the start-page does not have the _recently closed tabs_,
-_suggestions_, and _privacy report_ sections.
+- open **Safari** and make sure the start-page does not have the _recently closed tabs_, _suggestions_, and _privacy
+  report_ sections.
 
 **on Finder**:
 
@@ -118,6 +120,7 @@ To disable SIP, reboot the machine in recovery mode and run `csrutil disable` fr
 To reenable SIP, reboot the machine in recovery mode and run `csrutil enable` from a terminal window.
 
 > [!NOTE]
-> To [reboot the machine in recovery mode](https://support.apple.com/en-gb/guide/mac-help/mchl82829c17/mac),
-> completely shut down the machine, then hold the power button until you see "loading options..." on screen.
-> Then select "recovery mode".
+>
+> To [reboot the machine in recovery mode](https://support.apple.com/en-gb/guide/mac-help/mchl82829c17/mac), completely
+> shut down the machine, then hold the power button until you see "loading options..." on screen. Then select "recovery
+> mode".

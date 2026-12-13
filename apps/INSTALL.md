@@ -13,8 +13,8 @@
 
 ## Raycast
 
-[Raycast](https://www.raycast.com/) preferences are exported in `<date>-backup.rayconfig` files
-under the [`/apps/raycast/`](/apps/raycast/) dir.
+[Raycast](https://www.raycast.com/) preferences are exported in `<date>-backup.rayconfig` files under the
+[`/apps/raycast/`](/apps/raycast/) dir.
 
 To setup **Raycast** app, open it up and complete the welcome journey, making sure to:
 
@@ -23,8 +23,8 @@ To setup **Raycast** app, open it up and complete the welcome journey, making su
 - set it to replace the macos emoji picker
 - grant it full access to _calendar_ / _contacts_ / _file system_ / _accessibility_
 
-Then import raycast settings, going to `settings (⌘ + ,)` > `Advanced` > `Import/Export`, and selecting
-one of the [backup files](/apps/raycast/).
+Then import raycast settings, going to `settings (⌘ + ,)` > `Advanced` > `Import/Export`, and selecting one of the
+[backup files](/apps/raycast/).
 
 Lastly, go to `Settings` > `Keyboard` > `Keyboard Shortcuts...` > `Spotlight` and remove the shortcut for Spotlight.
 
@@ -40,8 +40,8 @@ Hence, no action required.
 The [Alt-tab](https://alt-tab-macos.netlify.app/) app reads its preferences from the
 `/Library/Preferences/com.lwouis.alt-tab-macos.plist` file (associated with the `com.lwouis.alt-tab-macos` domain).
 
-The [`alt-tab-settings.sh`](/apps/alt-tab/alt-tab-settings.sh) script sets `alt-tab` preferences
-by updating directly the plist file using the `defaults` command.
+The [`alt-tab-settings.sh`](/apps/alt-tab/alt-tab-settings.sh) script sets `alt-tab` preferences by updating directly
+the plist file using the `defaults` command.
 
 To apply `alt-tab` settings, simply source the script:
 
@@ -56,8 +56,8 @@ Then open the app, and grant it accessibility access rights only (no screen reco
 The [KeyClu](https://github.com/Anze/KeyCluCask) app reads its preferences from the
 `/Library/Preferences/com.0804Team.KeyClu.plist` file (associated with the `com.0804Team.KeyClu` domain).
 
-The [`keyclu-settings.sh`](/apps/keyclu/keyclu-settings.sh) script sets `keyclu` preferences
-by updating directly the plist file using the `defaults` command.
+The [`keyclu-settings.sh`](/apps/keyclu/keyclu-settings.sh) script sets `keyclu` preferences by updating directly the
+plist file using the `defaults` command.
 
 To apply `keyclu` settings, simply source the script:
 
@@ -67,16 +67,17 @@ source <this-repo-path>/apps/keyclu/keyclu-settings.sh
 
 Then, open the app and grant it accessibility access rights.
 
-It might be worth also to download and import the [keyclu extensions](https://github.com/Anze/KeyCluExtensions/tree/main).
+It might be worth also to download and import the
+[keyclu extensions](https://github.com/Anze/KeyCluExtensions/tree/main).
 
 ## Hidden Bar
 
 The [HiddenBar](https://github.com/dwarvesv/hidden) app reads its preferences from the
-`Library/Containers/com.dwarvesv.minimalbar/Data/Library/Preferences/com.dwarvesv.minimalbar.plist` file
-(associated with the `com.dwarvesv.minimalbar` domain).
+`Library/Containers/com.dwarvesv.minimalbar/Data/Library/Preferences/com.dwarvesv.minimalbar.plist` file (associated
+with the `com.dwarvesv.minimalbar` domain).
 
-The [`hiddenbar-settings.sh`](/apps/hiddenbar/hiddenbar-settings.sh) script sets `hiddenbar` preferences
-by updating directly the plist file using the `defaults` command.
+The [`hiddenbar-settings.sh`](/apps/hiddenbar/hiddenbar-settings.sh) script sets `hiddenbar` preferences by updating
+directly the plist file using the `defaults` command.
 
 To apply `hiddenbar` settings, simply source the script:
 
@@ -88,12 +89,10 @@ Then, open the app and declutter the system bar.
 
 ## VSCode
 
-Visual Studio Code reads user preferences from
-`$HOME/Library/Application Support/Code/User/settings.json`.
+Visual Studio Code reads user preferences from `$HOME/Library/Application Support/Code/User/settings.json`.
 
-The [`/vscode/settings.json`](/apps/vscode/settings.json) file holds only the settings worth
-keeping. The live file is **not** symlinked: VS Code and its extensions write to it all the time,
-so it stays a regular, machine-local file.
+The [`/vscode/settings.json`](/apps/vscode/settings.json) file holds only the settings worth keeping. The live file is
+**not** symlinked: VS Code and its extensions write to it all the time, so it stays a regular, machine-local file.
 
 To apply the settings, run:
 
@@ -102,19 +101,18 @@ bash <this-repo-path>/apps/vscode/vscode-settings.sh
 ```
 
 - If the live `settings.json` doesn't exist, it is created from the repo file.
-- Otherwise the repo settings are deep-merged into it. Repo values win, and settings that exist
-  only locally are kept.
+- Otherwise the repo settings are deep-merged into it. Repo values win, and settings that exist only locally are kept.
 
-Running the script again is safe. To keep a setting you changed in VS Code, copy it into the repo
-file by hand.
+Running the script again is safe. To keep a setting you changed in VS Code, copy it into the repo file by hand.
 
 > [!NOTE]
+>
 > Keep the repo file strict JSON (no comments or trailing commas).
 
 ## Telegram
 
-[Telegram](https://telegram.org) preferences must be set manually.
-Open the app and log in with QR code via the iPhone, and then set the following preferences:
+[Telegram](https://telegram.org) preferences must be set manually. Open the app and log in with QR code via the iPhone,
+and then set the following preferences:
 
 - Enable mic and cam access
 - Go to `Settings` > `General` and disable large emoji
@@ -134,7 +132,8 @@ Open the app and log in with QR code via the iPhone, and then set the following 
 
 [Linear](https://linear.app)'s preferences are stored in cloud. Hence, no action required.
 
-However, just in case the custom color theme gets lost, it is saved in [`apps/linear/theme.json`](/apps/linear/theme.json).
+However, just in case the custom color theme gets lost, it is saved in
+[`apps/linear/theme.json`](/apps/linear/theme.json).
 
-To apply it, open the app, go to `Preferences` > `Interface and Theme` > `Sharing`.
-Then, click `import theme` and paste the content of the backup file.
+To apply it, open the app, go to `Preferences` > `Interface and Theme` > `Sharing`. Then, click `import theme` and paste
+the content of the backup file.
