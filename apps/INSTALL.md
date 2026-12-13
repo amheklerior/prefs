@@ -1,5 +1,6 @@
 # App Preferences Setup
 
+- [1Password](#1password)
 - [Raycast](#raycast)
 - [Ghostty](#ghostty)
 - [AltTab](#alttab)
@@ -10,6 +11,19 @@
 - [Todoist](#todoist)
 - [Notion](#notion)
 - [Linear](#linear)
+
+## 1Password
+
+[1Password](https://1password.com) preferences must be set manually. Open the app, login, and set the following:
+
+- Go to `Settings` > `General` and disable "warn when cannot autofil"
+- Go to `Settings` > `Appearance` and set the _compact_ style
+- Go to `Settings` > `Security` and enable _touchID_, unlock with mac password (for 8h), require account password after 30 days
+- Go to `Settings` > `Security` and enable autolock on _sleep_ or after _1h_ of inactivity
+- Go to `Settings` > `Browser` and disable browser integration
+- Go to `Settings` > `Autofil` and disable it
+- Go to `Settings` > `Developer` and enable 1password cli integration
+- Go to `Settings` > `Developer` and enable using 1password as SSH agent (display key names, ask for approval on _applications_, and remember it until it locks, and select _Ghostty_ as terminal for opening SSH URLs)
 
 ## Raycast
 
