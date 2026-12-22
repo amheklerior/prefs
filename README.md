@@ -39,7 +39,7 @@ the [apps prefs guide](/apps/INSTALL.md).
 
 ## The Bigger Picture
 
-They are part of my [System Environment Setup](https://github.com/Amheklerior/sysenv) for quickly setting up new
+They are part of my [System Environment Setup](https://github.com/amheklerior/sysenv) for quickly setting up new
 machines.
 
 ## Credits
