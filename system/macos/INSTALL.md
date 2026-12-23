@@ -46,20 +46,9 @@ Additionally, on laptop devices:
 
 ## Apple Apps Preferences
 
-First,
-[disable System Integrity Protection (SIP)](/system/macos/INSTALL.md#enablingdisabling-sip-system-integrity-protection-on-macos)
-(This is necessary to be able to setup Apple apps preferences via scripts).
-
-Then, open a new terminal window and run the following shell command:
-
-```sh
-source <this-repo-path>/system/macos/apple-apps.sh
-```
-
-Then, [re-enable the SIP](/system/macos/INSTALL.md#enablingdisabling-sip-system-integrity-protection-on-macos) and
-restart.
-
-After that, the following manual steps remain...
+Apple apps (Safari, Mail, Notes, Passwords, ...) are sandboxed: their preferences live in protected containers that
+scripts can only write to with SIP disabled or Full Disk Access granted to the terminal. Rather than weakening the
+system for a handful of one-off settings, they're applied by hand.
 
 - Open the **Mail**, **Notes**, **Photos**, and **Messages** apps and sync all content from iCloud
 
@@ -69,13 +58,14 @@ After that, the following manual steps remain...
 - order the mail boxes as: _main_ - _secondary_ - _work_
 - move the _Newsletter_ mail folder within the favorites list
 - go to `Settings` > `Fonts & colors` and opt for warmer tones (Cantalupe / Salmon / Honeydew)
+- go to `Settings` > `General` and include _junk_ in the search results
 
 **on Notes**:
 
 - sync all notes from iCloud
 - set gallery view over list view
 - go to `Settings` and set to sort notes by title
-- go to `Settings` and uncheck to automatically sort checked items in a list
+- go to `Settings` and set _sort checked items_ to _manually_ (don't sort them automatically)
 - go to `Settings` and enable touch-id to unlock notes (if applies)
 
 **on Calendar**:
@@ -90,8 +80,19 @@ After that, the following manual steps remain...
 
 **on Safari**:
 
-- open **Safari** and make sure the start-page does not have the _recently closed tabs_, _suggestions_, and _privacy
-  report_ sections.
+- go to `Settings` > `General` and uncheck _open "safe" files after downloading_
+- go to `Settings` > `Tabs` and set the _tab layout_ to _compact_, and uncheck _show color in tab bar_
+- go to `Settings` > `Tabs` and check _⌘-click opens a link in a new tab_, and uncheck _when a new tab or window opens,
+  make it active_
+- go to `Settings` > `Search` and uncheck _include search engine suggestions_
+- go to `Settings` > `Privacy` and check _block all cookies_
+- go to `Settings` > `Privacy` and check _allow websites to check for Apple Pay and Apple Card_
+- go to `Settings` > `Advanced` and check _save articles for offline reading automatically_ (reading list)
+- make sure the start-page does not have the _recently closed tabs_, _suggestions_, and _privacy report_ sections
+
+**on Passwords**:
+
+- from the `View` menu, show accounts by their website rather than by their title
 
 **on Finder**:
 
@@ -112,15 +113,3 @@ After that, the following manual steps remain...
 **on Messages**:
 
 - sync all messages from iCloud
-
-## Enabling/Disabling SIP (System Integrity Protection) on MacOS
-
-To disable SIP, reboot the machine in recovery mode and run `csrutil disable` from a terminal window.
-
-To reenable SIP, reboot the machine in recovery mode and run `csrutil enable` from a terminal window.
-
-> [!NOTE]
->
-> To [reboot the machine in recovery mode](https://support.apple.com/en-gb/guide/mac-help/mchl82829c17/mac), completely
-> shut down the machine, then hold the power button until you see "loading options..." on screen. Then select "recovery
-> mode".

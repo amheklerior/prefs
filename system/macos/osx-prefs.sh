@@ -110,6 +110,13 @@ defaults write com.apple.iCal BirthdayEventsGenerationLastLocale -string "en_IT"
 # Set 12-hours time format
 # defaults write -g AppleICUForce12HourTime -bool true
 
+# Show short names for people, as "John D." (first name & last initial)
+# NOTE: global keys, used by Contacts, Mail, Messages, etc. (Contacts → Settings
+#   → General → Short Name Format). Format values: 0 = full name, 1 = first name &
+#   last initial, 2 = first initial & last name, 3 = first name only, 4 = last name only
+defaults write -g NSPersonNameDefaultShortNameEnabled -bool true
+defaults write -g NSPersonNameDefaultShortNameFormat -int 1
+
 #------------------------------------------------------------------------------------#
 #                                 • Timezone •                                       #
 #------------------------------------------------------------------------------------#

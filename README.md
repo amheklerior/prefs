@@ -20,7 +20,6 @@ prefs/
 └── system/
     └── macos/
         ├── INSTALL.md
-        ├── apple-apps.sh
         └── osx-prefs.sh
 ```
 
