@@ -63,15 +63,21 @@ defaults write com.apple.rapport familySyncedName -string "$name"
 #------------------------------------------------------------------------------------#
 log "enabling automatic software updates preferences..."
 
-updates="/Library/Preferences/com.apple.SoftwareUpdates"
+updates="/Library/Preferences/com.apple.SoftwareUpdate"
 
 # Automatically check for software updates and download them
 sudo defaults write $updates AutomaticCheckEnabled -bool true
 sudo defaults write $updates AutomaticDownload -bool true
 
-# Automatically install critical updates
+# Automatically install critical updates (security responses and system data files)
 sudo defaults write $updates ConfigDataInstall -bool true
 sudo defaults write $updates CriticalUpdateInstall -bool true
+
+# Automatically install macOS updates (point releases only: major upgrades stay manual)
+sudo defaults write $updates AutomaticallyInstallMacOSUpdates -bool true
+
+# Don't automatically update App Store apps
+sudo defaults write /Library/Preferences/com.apple.commerce AutoUpdate -bool false
 
 #------------------------------------------------------------------------------------#
 #                       • Language / Locale / Formats •                              #
