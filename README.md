@@ -13,7 +13,6 @@ prefs/
 │   ├── hiddenbar/
 │   ├── keyclu/
 │   ├── linear/
-│   ├── raycast/
 │   └── vscode/
 ├── devices/
 │   └── nuphy-air75-kbd/

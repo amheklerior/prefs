@@ -18,17 +18,19 @@
 
 - Go to `Settings` > `General` and disable "warn when cannot autofil"
 - Go to `Settings` > `Appearance` and set the _compact_ style
-- Go to `Settings` > `Security` and enable _touchID_, unlock with mac password (for 8h), require account password after 30 days
+- Go to `Settings` > `Security` and enable _touchID_, unlock with mac password (for 8h), require account password after
+  30 days
 - Go to `Settings` > `Security` and enable autolock on _sleep_ or after _1h_ of inactivity
 - Go to `Settings` > `Browser` and disable browser integration
 - Go to `Settings` > `Autofil` and disable it
 - Go to `Settings` > `Developer` and enable 1password cli integration
-- Go to `Settings` > `Developer` and enable using 1password as SSH agent (display key names, ask for approval on _applications_, and remember it until it locks, and select _Ghostty_ as terminal for opening SSH URLs)
+- Go to `Settings` > `Developer` and enable using 1password as SSH agent (display key names, ask for approval on
+  _applications_, and remember it until it locks, and select _Ghostty_ as terminal for opening SSH URLs)
 
 ## Raycast
 
-[Raycast](https://www.raycast.com/) preferences are exported in `<date>-backup.rayconfig` files under the
-[`/apps/raycast/`](/apps/raycast/) dir.
+[Raycast](https://www.raycast.com/) preferences are exported into the `raycast-settings-export` document of my personal
+1Password _Private_ vault, along with the passphrase they're encrypted with (`export passphrase` field).
 
 To setup **Raycast** app, open it up and complete the welcome journey, making sure to:
 
@@ -37,8 +39,14 @@ To setup **Raycast** app, open it up and complete the welcome journey, making su
 - set it to replace the macos emoji picker
 - grant it full access to _calendar_ / _contacts_ / _file system_ / _accessibility_
 
-Then import raycast settings, going to `settings (⌘ + ,)` > `Advanced` > `Import/Export`, and selecting one of the
-[backup files](/apps/raycast/).
+Then download the latest export from 1Password:
+
+```sh
+op document get raycast-settings-export --vault Private --out-file ~/Downloads/raycast.rayconfig
+```
+
+And import it, going to `settings (⌘ + ,)` > `Advanced` > `Import/Export`, selecting the downloaded file, and entering
+the `export passphrase` from the same 1Password document. Then delete the downloaded file.
 
 Lastly, go to `Settings` > `Keyboard` > `Keyboard Shortcuts...` > `Spotlight` and remove the shortcut for Spotlight.
 
