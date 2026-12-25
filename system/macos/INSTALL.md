@@ -42,6 +42,7 @@ After this, a few manual steps remain...
 Additionally, on laptop devices:
 
 - Setup Touch-ID (`System Settings` > `Touch ID & Password`)
+- Enable Touch ID for sudo (run `<this-repo-path>/system/macos/touchid-sudo.sh`)
 - Register my payment cards and enable `hide-my-email` for payments (via the Apple _Wallet_ app)
 
 ## Apple Apps Preferences

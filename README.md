@@ -19,7 +19,8 @@ prefs/
 └── system/
     └── macos/
         ├── INSTALL.md
-        └── osx-prefs.sh
+        ├── osx-prefs.sh
+        └── touchid-sudo.sh
 ```
 
 - `apps/` - contains preferences and configuration files for third-party applications such as
